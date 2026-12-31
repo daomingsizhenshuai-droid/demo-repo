@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main() {
-    printf("苹果\n");
+    printf("鸭梨\n");
     return 0;
 }
